@@ -3,6 +3,12 @@ draft = false
 +++
 
 # Publications
+
+## 2027
+[57] Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker<br>
+Yunfei Hou, Xiangyu Li, <u>Yue Dong</u>, Jia Chen, Evangelos Papalexakis<br>
+*IEEE EDUNINE 2027*  
+
 ## 2026
 [56] A Label-Free Framework for Evaluating RAG Chatbots with a 16-Month Production Case Study<br>
 Lusine Hayrapetyan, Shaun Colegado, Gary Wang, Haz Sameen Shahgir, <u>Yue Dong</u>, Yunfei Hou<br>
