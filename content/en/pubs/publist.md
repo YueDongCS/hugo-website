@@ -3,6 +3,15 @@ draft = false
 +++
 
 # Publications
+
+## 2027
+[58] [Visual Grounding Safety in Vision-Language Models](https://openreview.net/forum?id=zQZVpPwjbo)<br>
+Erfan Shayegani, Kundan Krishna, <u>Yue Dong</u>, Nael Abu-Ghazaleh, Leon Alexander Gatys, Shruti Palaskar<br>
+*ICLR 2027*
+[57] Clearing the Fog of War: Lessons from Vibe Coding a Red Alert Map Hacker<br>
+Yunfei Hou, Xiangyu Li, <u>Yue Dong</u>, Jia Chen, Evangelos Papalexakis<br>
+*IEEE EDUNINE 2027*
+
 ## 2026
 [56] A Label-Free Framework for Evaluating RAG Chatbots with a 16-Month Production Case Study<br>
 Lusine Hayrapetyan, Shaun Colegado, Gary Wang, Haz Sameen Shahgir, <u>Yue Dong</u>, Yunfei Hou<br>
