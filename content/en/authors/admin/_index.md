@@ -66,13 +66,13 @@ Hi, I am Yue (/yoo-eh/) Dong, an assistant professor of computer science and eng
 
 My research interests include natural language processing, large language models, machine learning, and artificial intelligence. I am the principal investigator (PI) of the Natural Language Processing Group at UCR, where we focus on controllable text generation, trustworthy LLMs (e.g., adversarial robustness), and efficient LLMs (e.g., KV cache optimization).
 
-**Prospective Students** (Updated April 2025):  
-Thank you for your interest! **I am planning to hire 1-2 co-advised PhD student for Fall 2026.**  
-You may apply directly through the [official UC Riverside website](https://www1.cs.ucr.edu/graduate/admissions).  
-You may also complete the [UCRNLP PhD application form](https://forms.gle/G3j5noAWNqFafygcA).  
-Due to the volume of emails, I will only respond to inquiries that include a [completed form submission](https://forms.gle/G3j5noAWNqFafygcA).  
-
-At this time, I do not have openings for master's students.
+**Prospective Students** (Updated December 2026):  \
+Thank you for your interest in our research!  \
+**I anticipate recruiting 1–2 co-advised PhD students for Fall 2027.**  \
+Due to the high volume of inquiries, I am unable to respond to individual emails from prospective students.  \
+Interested applicants are encouraged to apply directly through the [official UC Riverside graduate admissions website](https://www1.cs.ucr.edu/graduate/admissions).  \
+\
+At this time, I do not have openings for master’s students.
 
 <!--
 [apply officially](https://www1.cs.ucr.edu/graduate/admissions/overview) by Jan. 5th 2024. Additionally, you may
